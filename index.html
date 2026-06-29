@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Rekha H Rathore - Frontend Developer & UI/UX Designer. Specializing in crafting modern, high-performance web experiences and intuitive interfaces.">
+    <meta name="keywords" content="Rekha H Rathore, Rekha Rathore, Frontend Developer, UI/UX Designer, Portfolio, Web Design, Figma, Java, SQL, Dronacharya College of Engineering">
+    <meta name="author" content="Rekha H Rathore">
+    <meta property="og:title" content="Rekha H Rathore | Frontend Developer & UI/UX Designer">
+    <meta property="og:description" content="Explore the portfolio of Rekha H Rathore - interactive projects, design work, and software engineering experience.">
+    <meta property="og:type" content="website">
+    <title>Rekha| Frontend Developer & UI/UX Designer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="custom-cursor-dot" id="customCursorDot"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader-content">
+            <span class="loader-logo">R</span>
+            <div class="loader-line">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text">Designing the future...</p>
+        </div>
+    </div>
+
+    <!-- Interactive Background -->
+    <div class="bg-mesh-container">
+        <div class="bg-mesh bg-mesh-1"></div>
+        <div class="bg-mesh bg-mesh-2"></div>
+        <div class="bg-mesh bg-mesh-3"></div>
+    </div>
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="navbar-header" id="navbarHeader">
+        <div class="navbar-container">
+            <a href="#home" class="logo-link" id="logoLink">
+                <span class="logo-text">R<span class="accent-dot">.</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active" id="nav-link-home">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link" id="nav-link-about">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link" id="nav-link-skills">Skills</a></li>
+                    <li class="nav-item"><a href="#experience" class="nav-link" id="nav-link-experience">Experience</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link" id="nav-link-projects">Projects</a></li>
+                    <li class="nav-item"><a href="#certifications" class="nav-link" id="nav-link-certifications">Credentials</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link" id="nav-link-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger-menu" id="hamburgerMenu" aria-label="Toggle Navigation Menu">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section section-padding">
+            <div class="container hero-container">
+                <div class="hero-content scroll-reveal fade-in">
+                    
+                    <h1 class="hero-heading">Hi, I'm <span class="text-gradient">Rekha H Rathore</span></h1>
+                    <h2 class="hero-subheading">I am a <span class="typing-text" id="typingText"></span><span class="typing-cursor">|</span></h2>
+                    <p class="hero-desc">
+                        Frontend Developer & UI/UX Designer dedicated to creating responsive, user-friendly, and visually appealing web experiences. Currently pursuing a B.Tech in Computer Science while continuously enhancing my skills in modern web development and interface design.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary ripple-effect" id="btnHeroProjects">
+                            <span>View Projects</span> <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary ripple-effect" id="btnHeroContact">
+                            <span>Contact Me</span>
+                        </a>
+                        <a href="c:\Users\0116TU\OneDrive\Desktop\resumee\Rekha_resume.pdf" target="_blank" rel="noopener" class="btn btn-outline ripple-effect" id="btnHeroResume">
+                            <span>Resume</span> <i class="fa-solid fa-external-link"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal fade-in">
+                    
+                    <h2 class="section-title">About Me</h2>
+                    <div class="underline-glow"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-details scroll-reveal slide-up">
+                        <h3 class="about-greeting">Blending Design &amp; Technology</h3>
+                        <p class="about-text">
+                            I am Rekha, a computer science student who treats design and code as two sides of the same coin. I enjoy engineering pixel-perfect layouts and modern web applications while ensuring users have seamless experiences. 
+                        </p>
+                        <p class="about-text">
+                            My journey in computer science has equipped me with strong software engineering principles, allowing me to build robust applications with languages like Java and SQL, and design high-fidelity systems in Figma.
+                        </p>
+                        <div class="about-stats-summary">
+                            <div class="stat-badge">
+                                <span class="stat-num">8.8</span>
+                                <span class="stat-lbl">CGPA B.Tech CSE</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-cards scroll-reveal slide-up">
+                        <!-- Objective Card -->
+                        <div class="about-card glass-card ripple-effect">
+                            <div class="card-icon-wrapper">
+                                <i class="fa-solid fa-bullseye card-icon"></i>
+                            </div>
+                            <h4 class="card-title">Career Objective</h4>
+                            <p class="card-desc">
+                                Seeking to leverage my technical skills in Frontend engineering and intuitive UI/UX design to deliver clean, maintainable, and high-performance digital products.
+                            </p>
+                        </div>
+                        
+                        <!-- Education Card -->
+                        <div class="about-card glass-card ripple-effect">
+                            <div class="card-icon-wrapper">
+                                <i class="fa-solid fa-graduation-cap card-icon"></i>
+                            </div>
+                            <h4 class="card-title">Education</h4>
+                            <p class="card-desc">
+                                <strong>B.Tech in Computer Science</strong> (2024 – 2028)<br>
+                                Dronacharya College of Engineering<br>
+                                <span class="card-small">Schooling: Sh. Sn. Sidheshwar Sr Sec Public School (XII: 85.8% | X: 85%)</span>
+                            </p>
+                        </div>
+                        
+                        <!-- Interests Card -->
+                        <div class="about-card glass-card ripple-effect">
+                            <div class="card-icon-wrapper">
+                                <i class="fa-solid fa-heart card-icon"></i>
+                            </div>
+                            <h4 class="card-title">Interests &amp; Passion</h4>
+                            <p class="card-desc">
+                                Fueled by curiosity and a passion for technology, I enjoy designing and developing modern web experiences that combine creativity, usability, and performance. Beyond technology, I have a strong interest in visual arts, which inspires my creativity and strengthens my eye for design.
+
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal fade-in">
+                    <span class="section-subtitle">Core Capabilities</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="underline-glow"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Languages Card -->
+                    <div class="skills-category-card glass-card scroll-reveal slide-up">
+                        <div class="skills-header">
+                            <i class="fa-solid fa-terminal icon-gradient"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <div class="skills-badges">
+                            <span class="skill-badge"><i class="fa-solid fa-code"></i> C</span>
+                            <span class="skill-badge"><i class="fa-solid fa-code"></i> C++</span>
+                            <span class="skill-badge"><i class="fa-brands fa-java"></i> Java</span>
+                            <span class="skill-badge"><i class="fa-brands fa-square-js"></i> JavaScript</span>
+                            <span class="skill-badge"><i class="fa-brands fa-python"></i> python</span>
+                            
+                        </div>
+                    </div>
+
+                    <!-- Frontend Card -->
+                    <div class="skills-category-card glass-card scroll-reveal slide-up">
+                        <div class="skills-header">
+                            <i class="fa-solid fa-code icon-gradient"></i>
+                            <h3>Frontend</h3>
+                        </div>
+                        <div class="skills-badges">
+                            <span class="skill-badge"><i class="fa-brands fa-html5"></i> HTML5</span>
+                            <span class="skill-badge"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                            <span class="skill-badge"><i class="fa-brands fa-react"></i> React.js</span>
+                            <span class="skill-badge"><i class="fa-solid fa-wind"></i> Tailwind CSS</span>
+                            <span class="skill-badge"><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend Card -->
+                    <div class="skills-category-card glass-card scroll-reveal slide-up">
+                        <div class="skills-header">
+                            <i class="fa-solid fa-server icon-gradient"></i>
+                            <h3>Backend</h3>
+                        </div>
+                        <div class="skills-badges">
+                            <span class="skill-badge"><i class="fa-brands fa-node-js"></i> Node.js</span>
+                            <span class="skill-badge"><i class="fa-solid fa-terminal"></i> Express.js</span>
+                            
+                        </div>
+                    </div>
+
+                    <!-- Database Card -->
+                    <div class="skills-category-card glass-card scroll-reveal slide-up">
+                        <div class="skills-header">
+                            <i class="fa-solid fa-database icon-gradient"></i>
+                            <h3>Database</h3>
+                        </div>
+                        <div class="skills-badges">
+                            <span class="skill-badge"><i class="fa-solid fa-database"></i> MySQL</span>
+                            <span class="skill-badge"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+                        </div>
+                    </div>
+
+                    <!-- UI/UX Card -->
+                    <div class="skills-category-card glass-card scroll-reveal slide-up">
+                        <div class="skills-header">
+                            <i class="fa-solid fa-compass-drafting icon-gradient"></i>
+                            <h3>UI/UX</h3>
+                        </div>
+                        <div class="skills-badges">
+                            <span class="skill-badge"><i class="fa-brands fa-figma"></i> Figma</span>
+                            <span class="skill-badge"><i class="fa-solid fa-palette"></i> Canva</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools Card -->
+                    <div class="skills-category-card glass-card scroll-reveal slide-up">
+                        <div class="skills-header">
+                            <i class="fa-solid fa-screwdriver-wrench icon-gradient"></i>
+                            <h3>Tools</h3>
+                        </div>
+                        <div class="skills-badges">
+                            <span class="skill-badge"><i class="fa-brands fa-git-alt"></i> Git</span>
+                            <span class="skill-badge"><i class="fa-brands fa-github"></i> GitHub</span>
+                            <span class="skill-badge"><i class="fa-solid fa-laptop-code"></i> VS Code</span>
+                            <span class="skill-badge"><i class="fa-solid fa-envelope-open-text"></i> Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal fade-in">
+                    <span class="section-subtitle">Chronology</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                    <div class="underline-glow"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Software Development Intern at Uno Minda -->
+                    <div class="timeline-item scroll-reveal slide-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">June 2026 – Present</div>
+                        <div class="timeline-content glass-card ripple-effect">
+                            <div class="timeline-header">
+                                <h3 class="role-title">Software Development Intern</h3>
+                                <h4 class="company-name"><i class="fa-solid fa-building"></i> Uno Minda</h4>
+                                <span class="location-tag"><i class="fa-solid fa-location-dot"></i> Gurugram, India</span>
+                            </div>
+                            <ul class="experience-bullets">
+                                <li>Working on modern web development projects using frontend technologies.</li>
+                                <li>Collaborating with the development team on feature implementation and bug fixing.</li>
+                                <li>Writing clean, reusable, and responsive code.</li>
+                                <li>Participating in code reviews and agile development practices.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Internship -->
+                    <div class="timeline-item scroll-reveal slide-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Aug 2025 – Sep 2025</div>
+                        <div class="timeline-content glass-card ripple-effect">
+                            <div class="timeline-header">
+                                <h3 class="role-title">UI/UX Design Intern</h3>
+                                <h4 class="company-name"><i class="fa-solid fa-building"></i> SkillCraft Technology</h4>
+                                <span class="location-tag"><i class="fa-solid fa-location-dot"></i> Gurugram, India</span>
+                            </div>
+                            <ul class="experience-bullets">
+                                <li>Orchestrated 5 detailed user research sessions and synthesized actionable user findings to resolve the three largest performance/crash issues on the mobile app, contributing to a 20% higher user satisfaction rating.</li>
+                                <li>Designed and refined high-fidelity layouts and interactive interfaces for web and mobile platforms using Figma, including a mobile fitness application and e-commerce checkout flow.</li>
+                                <li>Adhered strictly to brand design guidelines and received a formal Letter of Recommendation for excellent deliverables, quality output, and consistency.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Volunteer -->
+                    <div class="timeline-item scroll-reveal slide-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Jan 2026 – Present</div>
+                        <div class="timeline-content glass-card ripple-effect">
+                            <div class="timeline-header">
+                                <h3 class="role-title">Graphic &amp; PR Volunteer</h3>
+                                <h4 class="company-name"><i class="fa-solid fa-users"></i> Google Developer Groups (GDG)</h4>
+                                <span class="location-tag"><i class="fa-solid fa-location-dot"></i> Dronacharya College of Engineering Chapter</span>
+                            </div>
+                            <ul class="experience-bullets">
+                                <li>Created engaging posters, slides, and social media creatives for technical events and supported organizing local community meetups.</li>
+                                <li>Managed PR campaigns and social media accounts to drive community engagement and expand student participation in workshops.</li>
+                                <li>Coordinated cross-functionally with GDG chapter leads to organize and support college hackathons, coding workshops, and speaking sessions.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal fade-in">
+                    <span class="section-subtitle">Portfolio Showpieces</span>
+                    <h2 class="section-title">Selected Works</h2>
+                    <div class="underline-glow"></div>
+                </div>
+
+                <!-- Filters -->
+                <div class="project-filters-container scroll-reveal fade-in">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="development">Development</button>
+                    <button class="filter-btn" data-filter="design">UI/UX Design</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1: Coffee Website (Development) -->
+                    <div class="project-card glass-card scroll-reveal slide-up" data-category="development">
+                        <div class="project-img-container">
+                            <div class="project-img-fallback coffee-fallback">
+                                <i class="fa-solid fa-mug-hot fallback-icon"></i>
+                                <span class="fallback-text">Coffee Experience Platform</span>
+                            </div>
+                            <div class="project-overlay">
+                                <p class="overlay-details">A beautiful landing page promoting a premium coffee experience. Built with semantic HTML and styled with modular, custom CSS transitions for interactive menus, smooth parallax scrolling, and localized beans guide.</p>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h3 class="project-title">Coffee Shop Premium Landing Page</h3>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3 Grid</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/Rekha115" target="_blank" rel="noopener" class="project-btn btn-secondary"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="https://rekha-portfolio-1bww.vercel.app/" target="_blank" rel="noopener" class="project-btn btn-primary">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: AI Chatbot (Development) -->
+                    <div class="project-card glass-card scroll-reveal slide-up" data-category="development">
+                        <div class="project-img-container">
+                            <div class="project-img-fallback chatbot-fallback">
+                                <i class="fa-solid fa-robot fallback-icon"></i>
+                                <span class="fallback-text">Java-Based NLP Chatbot</span>
+                            </div>
+                            <div class="project-overlay">
+                                <p class="overlay-details">A custom NLP Chatbot developed using core Java. Processes user queries with basic tokenization and matches patterns to produce contextual, helpful dialogue responses using object-oriented principles.</p>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h3 class="project-title">Java-Based NLP Chatbot</h3>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">OOP</span>
+                                <span class="tech-tag">NLP Basics</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/Rekha115" target="_blank" rel="noopener" class="project-btn btn-secondary"><i class="fa-brands fa-github"></i> Repository</a>
+                                <a href="#" class="project-btn btn-primary disabled" aria-disabled="true">Backend CLI <i class="fa-solid fa-terminal"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Fitness Mobile App UI/UX (Design) -->
+                    <div class="project-card glass-card scroll-reveal slide-up" data-category="design">
+                        <div class="project-img-container">
+                            <div class="project-img-fallback fitness-fallback">
+                                <i class="fa-solid fa-dumbbell fallback-icon"></i>
+                                <span class="fallback-text">Fitness Mobile Application</span>
+                            </div>
+                            <div class="project-overlay">
+                                <p class="overlay-details">A comprehensive mobile app designed to help fitness enthusiasts track their physical activities, custom meal plans, and sleep routines. Showcases interactive prototypes and simplified navigation flows.</p>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h3 class="project-title">Fitness Mobile App UI/UX</h3>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Figma</span>
+                                <span class="tech-tag">User Research</span>
+                                <span class="tech-tag">Prototyping</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://www.linkedin.com/in/rekha-h-rathore-284807324" target="_blank" rel="noopener" class="project-btn btn-secondary"><i class="fa-brands fa-linkedin"></i> Contact</a>
+                                <a href="https://www.figma.com" target="_blank" rel="noopener" class="project-btn btn-primary">Figma Prototype <i class="fa-solid fa-bezier-curve"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Student Grader System (Development) -->
+                    <div class="project-card glass-card scroll-reveal slide-up" data-category="development">
+                        <div class="project-img-container">
+                            <div class="project-img-fallback grader-fallback">
+                                <i class="fa-solid fa-chart-line fallback-icon"></i>
+                                <span class="fallback-text">Student Grader System</span>
+                            </div>
+                            <div class="project-overlay">
+                                <p class="overlay-details">Designed and developed a secure, relational system to track student grades and overall classroom academic performance. Uses robust SQL schemas and OOP backend logic for reliable retrieval.</p>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h3 class="project-title">Student Grader Tracker System</h3>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">SQL</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/Rekha115" target="_blank" rel="noopener" class="project-btn btn-secondary"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="#" class="project-btn btn-primary disabled" aria-disabled="true">Database DB <i class="fa-solid fa-database"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: E-commerce Checkout Redesign (Design) -->
+                    <div class="project-card glass-card scroll-reveal slide-up" data-category="design">
+                        <div class="project-img-container">
+                            <div class="project-img-fallback checkout-fallback">
+                                <i class="fa-solid fa-cart-shopping fallback-icon"></i>
+                                <span class="fallback-text">E-commerce Redesign</span>
+                            </div>
+                            <div class="project-overlay">
+                                <p class="overlay-details">Redesigned the e-commerce purchase checkout flow to streamline payment selection, reduce form fields, establish visual hierarchies, and minimize user purchase abandonment rates.</p>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h3 class="project-title">E-commerce Checkout Redesign</h3>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Figma</span>
+                                <span class="tech-tag">Interaction Design</span>
+                                <span class="tech-tag">UI Redesign</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://www.linkedin.com/in/rekha-h-rathore-284807324" target="_blank" rel="noopener" class="project-btn btn-secondary"><i class="fa-brands fa-linkedin"></i> Contact</a>
+                                <a href="https://www.figma.com" target="_blank" rel="noopener" class="project-btn btn-primary">Figma Layout <i class="fa-solid fa-layer-group"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal fade-in">
+                    <span class="section-subtitle">Credentials</span>
+                    <h2 class="section-title">Certifications &amp; Awards</h2>
+                    <div class="underline-glow"></div>
+                </div>
+
+                <div class="certifications-grid">
+                    <!-- Cert 1 -->
+                    <div class="cert-card glass-card scroll-reveal slide-up">
+                        <div class="cert-border-glow"></div>
+                        <div class="cert-body">
+                            <div class="cert-icon-box">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+                            <h3 class="cert-title">Appreciation Certificate</h3>
+                            <p class="cert-org">Google Developer Groups (GDG)</p>
+                            <span class="cert-date"><i class="fa-regular fa-calendar"></i>2026</span>
+                            <a href="https://drive.google.com/file/d/1IgM7eFVESa3vCZ0HX4mLvrNmQYLDWAJc/view?usp=sharing" target="_blank" rel="noopener" class="cert-link">Verify Certificate <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card glass-card scroll-reveal slide-up">
+                        <div class="cert-border-glow"></div>
+                        <div class="cert-body">
+                            <div class="cert-icon-box">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <h3 class="cert-title">Data Structures and Algorithms Design</h3>
+                            <p class="cert-org">Nptel</p>
+                            <span class="cert-date"><i class="fa-regular fa-calendar"></i> 2025</span>
+                            <a href="https://drive.google.com/file/d/1_LMe4zhvc-tdwmhQ-q28HGtUvyVdqNz2/view?usp=sharing" target="_blank" rel="noopener" class="cert-link">Verify Certificate <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card glass-card scroll-reveal slide-up">
+                        <div class="cert-border-glow"></div>
+                        <div class="cert-body">
+                            <div class="cert-icon-box">
+                                <i class="fa-solid fa-database"></i>
+                            </div>
+                            <h3 class="cert-title">SQL and Relational Databases 101</h3>
+                            <p class="cert-org">Cognitive Class</p>
+                            <span class="cert-date"><i class="fa-regular fa-calendar"></i> 2025</span>
+                            <a href="https://drive.google.com/file/d/1JwO4J9a-6h2TG93JnQwW_yzwzk0Z2uPo/view?usp=sharing" target="_blank" rel="noopener" class="cert-link">Verify Certificate <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4 -->
+                    <div class="cert-card glass-card scroll-reveal slide-up">
+                        <div class="cert-border-glow"></div>
+                        <div class="cert-body">
+                            <div class="cert-icon-box">
+                                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            </div>
+                            <h3 class="cert-title">Data Analytics &amp; Technology Job Simulation</h3>
+                            <p class="cert-org">Deloitte Australia (via Forage)</p>
+                            <span class="cert-date"><i class="fa-regular fa-calendar"></i> 2025</span>
+                            <a href="https://drive.google.com/file/d/1-Mqp6DKgSCTSv_3FvWjSTv090tV146za/view?usp=sharing" target="_blank" rel="noopener" class="cert-link">Verify Certificate <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+               
+                  <!-- Cert 5 -->
+                    <div class="cert-card glass-card scroll-reveal slide-up">
+                        <div class="cert-border-glow"></div>
+                        <div class="cert-body">
+                            <div class="cert-icon-box">
+                                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            </div>
+                            <h3 class="cert-title">Introduction to Generative AI Studio</h3>
+                            <p class="cert-org">Google Cloud (via Simplilearn)</p>
+                            <span class="cert-date"><i class="fa-regular fa-calendar"></i> 2026</span>
+                            <a href="https://drive.google.com/file/d/1V-2-Q6J_KDT-AiReODQRnmL8lNB-BF7n/view?usp=drive_link" target="_blank" rel="noopener" class="cert-link">Verify Certificate <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                
+                   <!-- Cert 6 -->
+                    <div class="cert-card glass-card scroll-reveal slide-up">
+                        <div class="cert-border-glow"></div>
+                        <div class="cert-body">
+                            <div class="cert-icon-box">
+                                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            </div>
+                            <h3 class="cert-title">Master Quantitative Aptitude</h3>
+                            <p class="cert-org">Unstop</p>
+                            <span class="cert-date"><i class="fa-regular fa-calendar"></i> 2026</span>
+                            <a href="https://drive.google.com/file/d/1LCwAL2aWAWttdZKakixYZijBUusOzn-_/view?usp=sharing" target="_blank" rel="noopener" class="cert-link">Verify Certificate <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                </section>
+
+                <!-- Honors & Awards Sub-section -->
+                <div class="honors-showcase-container scroll-reveal slide-up">
+                    <h3 class="honors-heading text-center"><i class="fa-solid fa-star text-gradient"></i> Honors &amp; Recognitions</h3>
+                    <div class="honors-grid">
+                        <div class="honor-item glass-card">
+                            <div class="honor-badge">
+                                <i class="fa-solid fa-file-signature"></i>
+                            </div>
+                            <div class="honor-info">
+                                <h4>Letter of Recommendation – Internship</h4>
+                                <p>Received for outstanding design precision, workflow speed, and collaborative contributions during the UI/UX internship at SkillCraft Technology.</p>
+                            </div>
+                        </div>
+                        <div class="honor-item glass-card">
+                            <div class="honor-badge">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+                            <div class="honor-info">
+                                <h4>Appreciation Certificate – GDG Hackathon</h4>
+                                <p>Recognized for exceptional volunteering, logistics organization, and coordination support during the college GDG hackathon.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal fade-in">
+                    <span class="section-subtitle">Get in Touch</span>
+                    <h2 class="section-title">Let's Create Together</h2>
+                    <div class="underline-glow"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info-container scroll-reveal slide-up">
+                        <h3 class="contact-info-title">Contact Information</h3>
+                        <p class="contact-info-desc">Feel free to reach out for internship opportunities, project collaborations, or just to say hello. My inbox is always open.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method-item">
+                                <div class="icon-box">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="method-details">
+                                    <span>Email me</span>
+                                    <a href="mailto:rathorerekhah052@gmail.com" class="method-value">rathorerekhah052@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-method-item">
+                                <div class="icon-box">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="method-details">
+                                    <span>Location</span>
+                                    <span class="method-value">Gurgaon, Haryana, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-container">
+                            <h4>Connect with me</h4>
+                            <div class="social-icons">
+                                <a href="https://github.com/Rekha115" target="_blank" rel="noopener" aria-label="GitHub Profile" class="social-link-icon">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/rekha-h-rathore-284807324" target="_blank" rel="noopener" aria-label="LinkedIn Profile" class="social-link-icon">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </a>
+                                <a href="mailto:rathorerekhah052@gmail.com" aria-label="Send Email" class="social-link-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-container">
+        <div class="container footer-content-grid">
+            <div class="footer-info">
+                <span class="footer-logo">R<span class="accent-dot">.</span></span>
+                <p class="footer-desc">Building digital products that unite sleek visual design and maintainable frontend architectures.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul class="footer-nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certifications">Credentials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Rekha H Rathore. All Rights Reserved. Crafted with <i class="fa-solid fa-heart accent-text"></i></p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTopBtn" aria-label="Scroll Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
