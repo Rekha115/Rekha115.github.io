@@ -517,6 +517,7 @@ function initContactForm() {
                 feedback.className = 'form-feedback-status error';
             }
 
+
             // Reset button state
             submitBtn.innerHTML = originalBtnText;
             submitBtn.style.pointerEvents = 'auto';
